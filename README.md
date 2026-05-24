@@ -30,12 +30,34 @@ npm run preview
 
 ## Despliegue en GitHub Pages
 
+La primera vez:
+
+1. Crear el repositorio en GitHub (ej: `damianra/sabor-express`).
+2. Subir el código:
+   ```bash
+   git remote add origin git@github.com:damianra/sabor-express.git
+   git push -u origin master
+   ```
+3. Publicar la web:
+   ```bash
+   npm run deploy
+   ```
+
+Para actualizaciones futuras, solo ejecutar:
+
 ```bash
-# Compilar y desplegar automáticamente
 npm run deploy
 ```
 
-El proyecto está configurado con `base: './'` en `vite.config.js` para compatibilidad total con GitHub Pages.
+Esto compila (`vite build`) y sube la carpeta `dist/` a la rama `gh-pages`.
+
+Luego, activar GitHub Pages en `https://github.com/damianra/sabor-express/settings/pages`:
+- **Source**: Deploy from a branch
+- **Branch**: `gh-pages` / `(root)`
+
+La URL será: `https://damianra.github.io/sabor-express`
+
+**Nota:** El proyecto usa `base: './'` en `vite.config.js` para compatibilidad con rutas relativas de GitHub Pages.
 
 ## Estructura del proyecto
 
