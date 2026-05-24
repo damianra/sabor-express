@@ -1,0 +1,114 @@
+[
+  {
+    "id": 1,
+    "name": "Pizza Muzzarella",
+    "category": "pizzas",
+    "price": 8500,
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500&q=80",
+    "description": "Masa casera, salsa de tomate, muzzarella, orégano y aceitunas"
+  },
+  {
+    "id": 2,
+    "name": "Pizza Napolitana",
+    "category": "pizzas",
+    "price": 9200,
+    "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=500&q=80",
+    "description": "Muzzarella, rodajas de tomate fresco, ajo, albahaca y aceite de oliva"
+  },
+  {
+    "id": 3,
+    "name": "Pizza Pepperoni",
+    "category": "pizzas",
+    "price": 9800,
+    "image": "https://images.unsplash.com/photo-1628840042765-356cda07504e?w=500&q=80",
+    "description": "Muzzarella y pepperoni americano con un toque de picante"
+  },
+  {
+    "id": 4,
+    "name": "Hamburguesa Clásica",
+    "category": "hamburguesas",
+    "price": 6200,
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500&q=80",
+    "description": "Pan brioche, 150g carne, lechuga, tomate, cebolla caramelizada y papas"
+  },
+  {
+    "id": 5,
+    "name": "Hamburguesa BBQ",
+    "category": "hamburguesas",
+    "price": 7500,
+    "image": "https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?w=500&q=80",
+    "description": "Doble carne, cheddar, bacon, cebolla crispy y salsa BBQ ahumada"
+  },
+  {
+    "id": 6,
+    "name": "Hamburguesa Veggie",
+    "category": "hamburguesas",
+    "price": 6800,
+    "image": "https://images.unsplash.com/photo-1520072959219-c595a5c977e8?w=500&q=80",
+    "description": "Medallón de lentejas y quinoa, palta, rúcula y mayonesa de zanahoria"
+  },
+  {
+    "id": 7,
+    "name": "Empanada de Carne",
+    "category": "empanadas",
+    "price": 1800,
+    "image": "https://images.unsplash.com/photo-1617135773878-1d4ad7ae220e?w=500&q=80",
+    "description": "Carne cortada a cuchillo, huevo, aceitunas y morrón en masa casera"
+  },
+  {
+    "id": 8,
+    "name": "Empanada de Jamón y Queso",
+    "category": "empanadas",
+    "price": 1700,
+    "image": "https://images.unsplash.com/photo-1604382354936-07c5d8a43972?w=500&q=80",
+    "description": "Jamón cocido y muzzarella gratinada con orégano"
+  },
+  {
+    "id": 9,
+    "name": "Empanada de Pollo",
+    "category": "empanadas",
+    "price": 1750,
+    "image": "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?w=500&q=80",
+    "description": "Pollo desmenuzado con salsa blanca, pimienta y cebolla de verdeo"
+  },
+  {
+    "id": 10,
+    "name": "Empanada Capresse",
+    "category": "empanadas",
+    "price": 1900,
+    "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=500&q=80",
+    "description": "Tomate, muzzarella, albahaca fresca y reducción de aceto balsámico"
+  },
+  {
+    "id": 11,
+    "name": "Coca-Cola 500ml",
+    "category": "bebidas",
+    "price": 1500,
+    "image": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?w=500&q=80",
+    "description": "Gaseosa original, bien fría y lista para disfrutar"
+  },
+  {
+    "id": 12,
+    "name": "Cerveza Artesanal IPA",
+    "category": "bebidas",
+    "price": 2800,
+    "image": "https://images.unsplash.com/photo-1608270586620-248524c67de9?w=500&q=80",
+    "description": "IPA de cuerpo medio, amargor cítrico y aroma a lúpulo fresco"
+  },
+  {
+    "id": 13,
+    "name": "Limonada Casera",
+    "category": "bebidas",
+    "price": 1200,
+    "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=500&q=80",
+    "description": "Limón, menta fresca y un toque de jengibre. Sin azúcar añadida"
+  },
+  {
+    "id": 14,
+    "name": "Agua Mineral",
+    "category": "bebidas",
+    "price": 900,
+    "image": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=500&q=80",
+    "description": "Agua mineral sin gas, 500ml. Ideal para acompañar tu comida"
+  }
+]
