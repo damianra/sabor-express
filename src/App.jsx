@@ -1,4 +1,5 @@
 import { useState, useMemo, useCallback } from 'react';
+import { AlertTriangle } from 'lucide-react';
 import products from './data/products.json';
 import useCartStore from './store/useCartStore';
 import Header from './components/Header';
@@ -41,6 +42,15 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-bg-page">
+      {/* Banner demo */}
+      <div className="bg-amber-100 border-b border-amber-200">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex items-center justify-center gap-2 text-sm text-amber-800">
+          <AlertTriangle className="w-4 h-4 shrink-0" aria-hidden="true" />
+          <span className="font-medium">Tienda de demostración</span>
+          <span className="hidden sm:inline">— Las compras son ficticias. Este sitio es solo una muestra.</span>
+        </div>
+      </div>
+
       <Header onCartClick={() => setIsCartOpen(true)} cartCount={totalItems} />
 
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
