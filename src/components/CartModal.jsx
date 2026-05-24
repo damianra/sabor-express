@@ -1,6 +1,7 @@
 import { useEffect, useRef, useCallback, useMemo } from 'react';
 import { X, Minus, Plus, ShoppingBag } from 'lucide-react';
 import { BRAND } from '../config/brand';
+import useCartStore from '../store/useCartStore';
 
 const CATEGORY_EMOJI = {
   pizzas: '🍕',
@@ -173,7 +174,10 @@ export default function CartModal({ isOpen, onClose, items, onUpdateQty, onRemov
                 href={whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={handleClose}
+                onClick={() => {
+                  useCartStore.getState().clearCart();
+                  handleClose();
+                }}
                 className="flex-1 px-4 py-2.5 rounded-xl bg-primary text-white font-medium hover:bg-primary-hover active:scale-[0.98] transition-all duration-200 shadow-sm text-center"
               >
                 Continuar
